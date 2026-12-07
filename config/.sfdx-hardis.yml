@@ -107,7 +107,6 @@ customCommands:
     description: Contributor basics - the commands the Level 1 labs ask for
     vscodeIcon: mortar-board
     sldsIcon: utility:education
-    welcomeIconClass: cyan
     commands:
       - id: training-l1-init
         label: Set up my training environment
@@ -164,7 +163,6 @@ customCommands:
     description: Contributor advanced - the commands the Level 2 labs ask for
     vscodeIcon: mortar-board
     sldsIcon: utility:education
-    welcomeIconClass: indigo
     commands:
       - id: training-l2-init
         label: Set up my training environment
@@ -235,7 +233,6 @@ customCommands:
     description: Release Manager - the commands the Level 3 labs ask for
     vscodeIcon: mortar-board
     sldsIcon: utility:education
-    welcomeIconClass: violet
     commands:
       - id: training-l3-init
         label: Set up my training environment
