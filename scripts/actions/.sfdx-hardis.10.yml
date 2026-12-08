@@ -1,0 +1,9 @@
+commandsPostDeploy:
+  - id: f5f32ce6-418b-47f1-8cdf-bb9d37c808fb
+    label: "\tLoad crew capacity reference data"
+    type: data
+    command: ""
+    parameters:
+      sfdmuProject: HeliosCrewRefData
+    runOnlyOnceByOrg: true
+    context: process-deployment-only
