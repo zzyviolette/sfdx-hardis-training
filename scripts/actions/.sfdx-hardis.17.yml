@@ -4,6 +4,7 @@ commandsPostDeploy:
     type: data
     command: ""
     parameters:
-      sfdmuProject: Handover Item
+      sfdmuProject: HandoverItem
     runOnlyOnceByOrg: true
     context: process-deployment-only
+    allowFailure: false
