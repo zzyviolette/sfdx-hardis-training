@@ -11,7 +11,7 @@
  */
 public with sharing class CrewCapacityBatch implements Database.Batchable<SObject>, Database.Stateful, Schedulable {
   // Rough panel output, used only to turn a panel count into kW
-  private static final Decimal KW_PER_PANEL  = 0.4;
+  private static final Decimal KW_PER_PANEL = 0.4;
 
   // Kept across the chunks of one run, for the summary email
   private Integer recalculated = 0;
