@@ -1,0 +1,9 @@
+commandsPostDeploy:
+  - id: d898b25b-76cd-4f87-8685-cc4b6e3f836b
+    label: Backfill Crew Size on existing installations
+    type: apex
+    command: ""
+    parameters:
+      apexScript: scripts/apex/backfill-crew-size.apex
+    runOnlyOnceByOrg: true
+    context: process-deployment-only
