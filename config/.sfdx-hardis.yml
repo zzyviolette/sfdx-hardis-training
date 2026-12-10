@@ -275,3 +275,4 @@ serviceNowPostDeploymentComments: true
 useDeltaDeployment: false
 useDeltaDeploymentWithDependencies: false
 useSmartDeploymentTests: false
+monitoringRepository: https://github.com/zzyviolette/sfdx-hardis-training-monitoring
